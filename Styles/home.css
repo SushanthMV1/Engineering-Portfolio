@@ -1,173 +1,175 @@
 * {
-  padding: 0;
-  margin: 0;
-  font-family: "Montserrat", sans-serif;
+	padding: 0;
+	margin: 0;
+	font-family: "Montserrat", sans-serif;
 }
 
 :root {
-  /* Colors */
-  --steel: #4a4a4a;
-  --yellow: #ffd700;
-  --blue: #1a73e8;
-  --white: #fff;
-  --softWhite: #f7f7f7;
+	/* Colors */
+	--steel: #353a40;
+	--yellow: #d7b84c;
+	--blue: #255a84;
+	--white: #fff;
+	--softWhite: #f5f6f8;
 
-  /* Font Sizes */
-  --reallyBig: 48px;
-  --veryBig: 40px;
-  --big: 24px;
-  --medium: 18px;
-  --small: 12px;
+	/* Font Sizes */
+	--reallyBig: 48px;
+	--veryBig: 40px;
+	--big: 24px;
+	--medium: 18px;
+	--small: 12px;
 
-  /* Font Sizes */
-  --heavy: 700;
-  --heavyLight: 600;
-  --normal: 500;
-  --light: 400;
+	/* Font Sizes */
+	--heavy: 700;
+	--heavyLight: 600;
+	--normal: 500;
+	--light: 400;
 }
 
 /* Common Elements */
 a {
-  text-decoration: none;
+	text-decoration: none;
 }
 
 section {
-  width: 100%;
-  height: 100vh;
-  padding: 5rem 5%;
-  box-sizing: border-box;
+	width: 100%;
+	height: 100vh;
+	padding: 5rem 5%;
+	box-sizing: border-box;
 }
 
 header {
-  text-align: center;
-  font-size: var(--reallyBig);
-  font-weight: var(--heavy);
+	text-align: center;
+	font-size: var(--reallyBig);
+	font-weight: var(--heavy);
 }
 
 /* Attribute Classes */
 .yellow {
-  color: var(--yellow);
+	color: var(--yellow);
 }
 
 .typingAnimation {
-  overflow: hidden;
-  white-space: nowrap;
-  box-sizing: border-box;
-  padding-right: 0.25rem;
-  border-right: solid 0.25rem var(--yellow);
-  animation: typingAnimationA 3s steps(30, end), typingAnimationB 0.6s infinite;
+	overflow: hidden;
+	white-space: nowrap;
+	box-sizing: border-box;
+	padding-right: 0.25rem;
+	border-right: solid 0.25rem var(--yellow);
+	animation:
+		typingAnimationA 3s steps(30, end),
+		typingAnimationB 0.6s infinite;
 }
 
 @keyframes typingAnimationB {
-  0% {
-    border-right: none;
-  }
+	0% {
+		border-right: none;
+	}
 
-  100% {
-    border-right: solid 0.25rem var(--yellow);
-  }
+	100% {
+		border-right: solid 0.25rem var(--yellow);
+	}
 }
 
 @keyframes typingAnimationA {
-  0% {
-    width: 0px;
-  }
+	0% {
+		width: 0px;
+	}
 
-  100% {
-    width: 255px;
-  }
+	100% {
+		width: 255px;
+	}
 }
 
 /* Navbar */
 nav {
-  background-color: var(--steel);
-  width: 100%;
-  height: 5rem;
-  padding: 0 5%;
-  box-sizing: border-box;
-  display: flex;
-  justify-content: space-between;
-  align-items: center;
-  position: fixed;
-  z-index: 2;
+	background-color: var(--steel);
+	width: 100%;
+	height: 5rem;
+	padding: 0 5%;
+	box-sizing: border-box;
+	display: flex;
+	justify-content: space-between;
+	align-items: center;
+	position: fixed;
+	z-index: 2;
 }
 
 #navLogo {
-  font-size: var(--big);
-  color: var(--yellow);
+	font-size: var(--big);
+	color: var(--yellow);
 }
 
 .navLink {
-  margin-left: 1rem;
-  font-size: var(--medium);
-  color: var(--white);
+	margin-left: 1rem;
+	font-size: var(--medium);
+	color: var(--white);
 }
 
 /* Wrapper */
 #wrapper {
-  scroll-snap-type: y proximity;
-  overflow-x: hidden;
+	scroll-snap-type: y proximity;
+	overflow-x: hidden;
 }
 
 /* Hero */
 #hero {
-  background-color: var(--blue);
-  width: 100%;
-  height: 100vh;
-  padding: 0 5%;
-  box-sizing: border-box;
-  display: flex;
-  align-items: center;
-  scroll-snap-align: center;
-  position: relative;
+	background-color: var(--blue);
+	width: 100%;
+	height: 100vh;
+	padding: 0 5%;
+	box-sizing: border-box;
+	display: flex;
+	align-items: center;
+	scroll-snap-align: center;
+	position: relative;
 }
 
 #heroBackground {
-  position: absolute;
-  left: 0;
-  z-index: 0;
-  width: 100vw;
-  height: 100vh;
-  overflow: hidden;
+	position: absolute;
+	left: 0;
+	z-index: 0;
+	width: 100vw;
+	height: 100vh;
+	overflow: hidden;
 }
 
 #heroBGGears {
-  width: 200px;
-  height: 200px;
-  position: absolute;
-  right: -20px;
-  top: 30px;
+	width: 200px;
+	height: 200px;
+	position: absolute;
+	right: -20px;
+	top: 30px;
 }
 
 #heroContent {
-  z-index: 1;
+	z-index: 1;
 }
 
 #heroHeader {
-  font-size: var(--reallyBig);
-  color: var(--white);
-  display: flex;
+	font-size: var(--reallyBig);
+	color: var(--white);
+	display: flex;
 }
 
 #heroSubHeader {
-  font-size: var(--veryBig);
-  color: var(--white);
+	font-size: var(--veryBig);
+	color: var(--white);
 }
 
 /* About */
 #about {
-  background-color: var(--softWhite);
+	background-color: var(--softWhite);
 }
 
 #aboutHeader {
-  color: var(--steel);
+	color: var(--steel);
 }
 
 /* Skills */
 #skills {
-  background-color: var(--blue);
+	background-color: var(--blue);
 }
 
 #skillsHeader {
-  color: var(--white);
+	color: var(--white);
 }
